@@ -1,4 +1,3 @@
-
 # Menu dictionary containing item numbers, names, and prices
 menu = {
   1: {"name": 'espresso', "price": 1.99},
